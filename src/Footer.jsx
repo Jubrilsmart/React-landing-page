@@ -12,9 +12,9 @@ function Footer(){
           <div id="right" >© 2025 {myApp}. All rights reserved.</div>
         </div>
         <div className='child2'>
-          <a href="#" aria-label="twitter" >Twitter</a>
-          <a href="#" aria-label="github" >GitHub</a>
-          <a href="#contact" >Contact</a>
+          <a href="https://x.com/IsmailJibrin_" aria-label="twitter" >Twitter</a>
+          <a href="https://github.com/Jubrilsmart/" aria-label="github" >GitHub</a>
+          <a href="https://www.instagram.com/ismaillibrin_/" >Instagram</a>
         </div>
       </div>
     </footer>
