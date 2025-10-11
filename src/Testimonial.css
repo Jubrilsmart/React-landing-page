@@ -1,0 +1,31 @@
+#testimony {
+    padding: 0 20px 20px;
+}
+
+#testimony>div>div {
+    border: 1px solid #1b1b32;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+#testimony blockquote {
+    margin: 5px 20px;
+}
+
+@media (min-width: 1024px) {
+    #testimony {
+    width: 65%;
+    margin: 0 auto;
+}
+
+    #testimony>div {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #testimony>div>div {
+        width: 45%;
+    }
+}

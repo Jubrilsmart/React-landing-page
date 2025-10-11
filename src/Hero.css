@@ -1,0 +1,126 @@
+#hero {
+    background-color: whitesmoke;  
+    color: #1b1b32; 
+    width: 100%;
+    padding: 70px 0 70px;
+}
+
+#hero > div {
+    padding: 30px;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+#hero > div > div > * {
+    margin-top: 20px;
+}
+
+.h-img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.hero-image {
+    padding: 20px;
+    box-shadow: 0 3px 1em 0.1em lightgray;
+    border-radius: 10px;
+    width: 300px;
+    margin: 10vw auto 5vw;
+
+}
+
+.hero-text > h1 {
+    font-size: 2.5rem;
+    font-weight: 950;
+    margin-top: 0;
+}
+
+.hero-text > p {
+    font-size: 1.1rem;
+}
+
+.hero-link {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-link > button {
+    padding: 15px 20px;
+    font-size: 19px;
+    color: white;
+    background-color: blue;
+    border-radius: 8px;
+    border: 1px solid transparent;
+}
+
+.hero-link > a {
+    padding: 15px;
+    outline: 1px solid grey;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #1b1b32;
+    font-size: 18px;
+}
+
+.hero-ul {
+    list-style: none;
+    padding: 0;
+}
+
+.hero-ul > * {
+    line-height: 30px;
+}
+
+@media (min-width: 500px) {
+    .hero-ul {
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 16px;
+    }
+
+    .hero-ul > * {
+       width: 50%; 
+    }
+}
+
+@media (min-width: 768px) {
+    #hero > div {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 94%;
+        margin: 0 auto;
+    }
+
+    .hero-ul {
+        font-size: 14px;
+    }
+
+    #hero > div > * {
+        width: 45%;
+        height: 350px;
+        margin: 50px 0;
+    }
+
+    .text-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .hero-image {
+        margin: unset;
+        width: 100%;
+        justify-self: flex-end;
+    }
+}
+
+@media (min-width: 1024px) {
+    #hero > div {
+        width: 65%;
+    }
+
+    #hero > div > * {
+    width: 45%;
+}
+
+}

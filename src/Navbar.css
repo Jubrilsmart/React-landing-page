@@ -1,0 +1,147 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 8vh;
+  box-shadow: 0 0 0.2em grey;
+  background-color: whitesmoke;
+  opacity: 0.96;
+}
+
+nav {
+  height: 8vh;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+
+.logo {
+  width: 55%;
+  align-self: center;
+}
+
+.mobile {
+  width: 100;
+  justify-self: flex-end;
+  align-self: center;
+
+}
+
+.content {
+  display: none;
+}
+
+.mobile button{
+  width: 40px;
+  height: 40px;
+  border: 0.1px solid grey;
+  border-radius: 5px;
+}
+
+.mobile-content {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  right: 0;
+  top: 8.1vh;
+  gap: 15px;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+}
+
+.mobile-content a {
+  text-decoration: none;
+  color: #1b1b32;
+  font-size: 1.2em;
+}
+
+.mobile-content a:last-child {
+  color: blue;
+}
+
+@media (min-width: 756px) {
+  .mobile {
+    display: none;
+  }
+
+  .content > a {
+    text-decoration: none;
+    color: #1b1b32;
+    font-size: 1.7vw;
+  }
+
+  .content > a:last-child {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+  }
+
+  .logo {
+    align-self: center;
+    font-size: 1.5rem;
+  }
+
+  .content {
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1rem;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  nav {
+    width: 65%;
+    margin: 0 auto;
+  }
+}

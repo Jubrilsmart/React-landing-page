@@ -1,16 +1,24 @@
-# React + Vite
+# React — Modern Landing Page UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is part of my **public learning journey** — building a complete landing page from scratch using React.
 
-Currently, two official plugins are available:
+### 🧩 Sections
+- Navbar  
+- Hero Section  
+- Features  
+- Pricing  
+- Testimonials  
+- Footer  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🧠 Goals
+- Practice modern UI layout and responsive design  
+- Improve design consistency and component structure  
+- Share my progress and lessons publicly  
 
-## React Compiler
+Follow my journey:
+- [Twitter](https://twitter.com/ismailjibrin_)
+- [Instagram](https://instagram.com/ismailjibrin_/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> “Every layout starts messy — the magic is in the iteration.” 🚀

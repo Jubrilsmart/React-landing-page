@@ -1,0 +1,47 @@
+#footer {
+    padding: 30px;
+    background-color: whitesmoke;
+}
+
+#footer > div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+
+.child1 {
+    display: flex;
+    gap:20px;
+    justify-content: center;
+}
+
+.child1>div:last-child {
+    font-size: 14px;
+    padding: 5px;
+}
+
+.child2 * {
+    padding: 8px;
+    margin: 2px;
+    text-decoration: none;
+    color: blue;
+}
+
+@media (min-width: 1020px) {
+    #footer > div {
+        width: 65%;
+        margin: 0 auto;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .child1>div:last-child {
+        padding: 10px;
+    }
+
+    .child1 {
+        margin-left: -20px;
+    }
+}

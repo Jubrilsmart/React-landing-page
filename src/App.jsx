@@ -34,26 +34,30 @@
 
 // export default App;
 
+import Pricing from './Pricing';
 import logo from '/vite.svg';
-import './App.css';
+import { Navbar } from './Navbar';
+import Hero from './Hero';
+import Features from './Features';
+import Testimonial from './Testimonial';
+import Footer from './Footer';
 
 
-const Navbar = () => {
+const App = () => {
   return (
-    <header>
-      <nav>
-        <div className='logo'>Logo
-          <img src="" />
-        </div>
-        <div className='content'>
-          <a href='#'>Home</a>
-          <a href='#'>Product</a>
-          <a href='#'>Pricing</a>
-          <a href='#'>About</a>
-        </div>
-      </nav>
-    </header>
-  )
+    <div>
+      <Navbar />
+      <Hero />
+      <Features /> 
+      <Pricing />
+      <Testimonial />
+       <section id="contact" className="">
+          <h2>Contact</h2>
+          <p>Have a question or want a custom version? Send an email to <a href="mailto:Jubrilsmart1@gmail.com">Jubrilsmart1@gmail.com</a></p>
+        </section>
+      <Footer />
+    </div>
+  );
 }
 
-export default Navbar;
+export default App;

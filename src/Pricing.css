@@ -1,0 +1,60 @@
+#pricing {
+    padding: 0 20px 100px;
+}
+
+.plans-card {
+    border: 1px solid #1b1b32;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 0.8em;
+}
+
+.plans-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.plans-card span {
+    color: green;
+}
+
+.plans-card li {
+    margin: 0;
+}
+
+.plans-card > div:first-child {
+    font-size: 1rem;
+    color: grey;
+    margin-bottom: 5px;
+}
+
+.plans-card > div:nth-of-type(2) {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.plans-card button {
+    width: 100%;
+    height: 50px;
+    font-size: 1.2em;
+    background-color: blue;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+
+@media (min-width: 1000px) {
+    #pricing {
+        width: 65%;
+        margin: 0 auto;
+    }
+
+    #pricing > div {
+        display: flex;
+        gap: 20px;
+    }
+
+    .plans-card {
+        width: 30%;
+    }
+}
