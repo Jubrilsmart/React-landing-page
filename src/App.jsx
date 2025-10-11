@@ -35,12 +35,12 @@
 // export default App;
 
 import Pricing from './Pricing';
-import logo from '/vite.svg';
 import { Navbar } from './Navbar';
 import Hero from './Hero';
 import Features from './Features';
 import Testimonial from './Testimonial';
 import Footer from './Footer';
+import Contact from './Contact';
 
 
 const App = () => {
@@ -51,10 +51,7 @@ const App = () => {
       <Features /> 
       <Pricing />
       <Testimonial />
-       <section id="contact" className="">
-          <h2>Contact</h2>
-          <p>Have a question or want a custom version? Send an email to <a href="mailto:Jubrilsmart1@gmail.com">Jubrilsmart1@gmail.com</a></p>
-        </section>
+      <Contact />
       <Footer />
     </div>
   );

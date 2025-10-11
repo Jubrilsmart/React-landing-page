@@ -17,7 +17,7 @@
     border: 1px solid #1b1b32;
     border-radius: 10px;
     padding: 15px;
-    font-size: 1.8vw;
+    font-size: 1.8rem;
 }
 
 .initial {
@@ -26,6 +26,7 @@
     background-color: ghostwhite;
     display: inline-block;
     border-radius: 5px;
+    font-size: 1.5rem;
     font-weight: 900;
     color: blue;
 }
@@ -53,6 +54,12 @@
     }
 }
 
+@media (min-width: 764px) {
+    .feature-card {
+        font-size: 1.9vw;
+    }
+}
+
 @media ( min-width: 1024px) {
     #features {
         width: 65%;
@@ -61,5 +68,6 @@
 
     .feature-card {
         width: 29%;
+        font-size: 16px;
     }
 }

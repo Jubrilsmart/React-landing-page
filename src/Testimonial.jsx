@@ -2,9 +2,10 @@ import './Testimonial.css'
 
 const Testimonial = () => {
     const t = [
-    {name: 'John D.', quote: 'This template saved me hours – clean and easy to use.'},
-    {name: 'Sarah K.', quote: 'Perfect for launching a minimal landing page quickly.'}
-  ];
+  { quote: "He delivered exactly what I wanted — fast and professional.", name: "Aisha T."},
+  { quote: "My website looks amazing on both phone and desktop. Highly recommend!", name: "David O." },
+  { quote: "Very easy to work with. Explained everything and got it live quickly.", name: "Chisom E." }
+];
 
     return (
         <section id="testimony">

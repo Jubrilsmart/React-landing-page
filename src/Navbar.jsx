@@ -3,7 +3,7 @@ import "./Navbar.css";
 
 const Logo = () => {
   return (
-    <div className='logo'>MyApp
+    <div className='logo'>CodedByIJ
           <img src="" />
     </div>
   )
@@ -15,10 +15,10 @@ const Navbar = () => {
       <nav>
         <Logo />
         <div className='content'>
-          <a href='#features'>Features</a>
+          <a href='#features'>Work</a>
           <a href='#pricing'>Pricing</a>
           <a href='#contact'>Contact</a>
-          <a href='#'>Learn more</a>
+          <a href='#'>Start a project</a>
         </div>
         <MobileNav />
       </nav>

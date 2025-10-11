@@ -2,14 +2,14 @@ import './Features.css';
 
 const Features = () => {
     const items = [
-    {title: 'Fast setup', desc: 'Clone, install, and run in minutes.'},
-    {title: 'Responsive', desc: 'Looks great on mobile, tablet and desktop.'},
-    {title: 'Easy to customize', desc: 'Well-structured components and variables.'}
+    {title: 'Fast start', desc: 'We kick off quickly. you share your idea, I bring it to life.'},
+    {title: 'Responsive Build', desc: 'Every section looks perfect on any device.'},
+    {title: 'Easy Handoff', desc: 'Clean files, easy edits — no stress after delivery.'},
   ];
     return (
         <section id="features">
-            <h1>Features</h1>
-            <p>Core features that make this template useful and fast to work with</p>  
+            <h1>My Process</h1>
+            <p>A clear, fast, and professional workflow — from idea to live site.</p>  
             <div>       
             { items.map((el) =>
                 <div className='feature-card' key="{items.title}">

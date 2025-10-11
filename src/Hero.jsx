@@ -7,19 +7,18 @@ const Hero = () => {
         <div>
             <div className="text-body">
                 <div className="hero-text">
-                    <h1>Launch your idea faster</h1>
-                    <p>A simple React landing page template to get you online in minutes. 
-                        Clean, responsive and easy to customise</p>
+                    <h1>I build fast, modern websites that help brands stand out.</h1>
+                    <p>From landing pages to full business sites — built with React, optimized for mobile, and ready to launch in days.</p>
                 </div>
                 <div className="hero-link">
-                    <button href="" >Get Started</button>
-                    <a href="">Learn more</a>
+                    <button href="" >Start a project</button>
+                    <a href="">View my work</a>
                 </div>
                 <ul className="hero-ul">
-                    <li>✅ React + Vite ready</li>
-                    <li>✅ Mobile-first responsive design</li>
-                    <li>✅ Reusable components</li>
+                    <li>✅ Ligtening fast perfomance</li>
                     <li>✅ Easy to deploy</li>
+                    <li>✅ Reusable components</li>
+                    <li>✅ Responsive layout for desktop and mobile</li>
                 </ul>
             </div>
             <div>
